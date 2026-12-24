@@ -1,4 +1,4 @@
-# HybridAMLNet V2: Anti-Money Laundering Detection on the Bitcoin Transaction Graph
+# HybridAMLNet: Anti-Money Laundering Detection on the Bitcoin Transaction Graph
 
 HybridAMLNet is a deep learning system that flags suspicious (illicit) Bitcoin transactions. It reads each transaction in two ways at once: by its own features (fees, sizes, timing) and by its position in the payment network. A learned gate decides, per transaction, how much to trust each view. Three such models are blended into one final score.
 
