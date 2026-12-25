@@ -95,8 +95,8 @@ What the seed does and does not guarantee:
 ## 4. Project Structure
 
 ```text
-HybridAMLNet_V2/
-├── data/
+HybridAMLNet/
+├── data/(cannot be uploaded due to largeness)
 │   ├── raw/                    # Elliptic classes, edgelist and features CSVs
 │   └── processed/              # Cached PyG graph
 ├── outputs/
@@ -146,8 +146,8 @@ python main.py --epochs 15 --seed 42
 ```python
 from google.colab import drive
 drive.mount('/content/drive')
-!unzip -q "/content/drive/MyDrive/HybridAMLNet_V2.zip" -d /content/
-%cd /content/HybridAMLNet_V2
+!unzip -q "/content/drive/MyDrive/HybridAMLNet.zip" -d /content/
+%cd /content/HybridAMLNet
 !pip install -q torch-geometric
 !python main.py --eval_only --device cuda
 ```
