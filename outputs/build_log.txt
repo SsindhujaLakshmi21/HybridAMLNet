@@ -1,0 +1,21 @@
+2026-12-15 19:28:28,594 - root - INFO - Initializing HybridAMLNet V2 Pipeline...
+2026-12-15 19:28:28,595 - root - INFO - Target execution device: cpu
+2026-12-15 19:28:28,595 - root - INFO - Loading Elliptic Bitcoin dataset and constructing V2 dual-perspective graph...
+2026-12-15 19:28:31,367 - root - INFO - V2 Graph ready: nodes=203,769, edges=468,710, features=520.
+2026-12-15 19:28:31,536 - root - INFO - Evaluation-only mode enabled: preserving existing outputs/best_model.pt.
+2026-12-15 19:28:31,537 - root - INFO - Evaluating optimal checkpoint on temporal test split (time-steps 35–49)...
+2026-12-15 19:28:31,538 - src.evaluate - INFO - Loading trained checkpoint from outputs/best_model.pt...
+2026-12-15 19:28:31,563 - src.evaluate - INFO - Evaluating HybridAMLNet V2 on test data...
+2026-12-15 19:28:34,309 - src.evaluate - INFO - Auto-calibrated optimal decision threshold: 0.7423
+2026-12-15 19:28:34,337 - src.evaluate - INFO - Confusion Matrix: TN=15536, FP=51, FN=326, TP=757 (Total Errors=377)
+2026-12-15 19:28:34,337 - src.evaluate - INFO - Evaluation complete. Test Metrics: {'accuracy': 0.9773845230953809, 'f1_macro': 0.8943234611554698, 'f1_minority': 0.8006345848757271, 'precision': 0.9368811881188119, 'recall': 0.6989843028624192, 'pr_auc': 0.7866254886768508, 'roc_auc': 0.9316254323497202}
+2026-12-15 19:28:34,339 - src.evaluate - INFO - Saved final metrics summary to outputs/metrics_summary.json
+2026-12-15 19:28:36,129 - src.evaluate - INFO - Saved confusion matrix and PR curve to outputs/
+2026-12-15 19:28:36,131 - root - INFO - === HybridAMLNet V2 Pipeline Completed Successfully! ===
+2026-12-15 19:28:36,131 - root - INFO -   accuracy: 0.9774
+2026-12-15 19:28:36,131 - root - INFO -   f1_macro: 0.8943
+2026-12-15 19:28:36,131 - root - INFO -   f1_minority: 0.8006
+2026-12-15 19:28:36,131 - root - INFO -   precision: 0.9369
+2026-12-15 19:28:36,131 - root - INFO -   recall: 0.6990
+2026-12-15 19:28:36,131 - root - INFO -   pr_auc: 0.7866
+2026-12-15 19:28:36,131 - root - INFO -   roc_auc: 0.9316
